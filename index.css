@@ -1,0 +1,161 @@
+@font-face {
+    font-family: "Chunko Bold";
+    src: url("./fonts/Chunko-Bold.woff2") format("woff2");
+    font-weight: lighter;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    max-width: 100vw;
+    height: 100vh;
+    font-family: "Nunito Sans", sans-serif;
+    line-height: 1.6;
+    background-color: #ff9300;
+    position: relative;
+    overflow: hidden;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    margin: 0;
+    padding: 0;
+    /* width: 100vw;
+    height: 100vh; */
+    /* border: 1px solid red; */
+}
+
+h1 {
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.text-container {
+    position: absolute;
+    top: 45%;
+    left: 75%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.title {
+    font-family: "Chunko Bold", sans-serif;
+    font-weight: normal;
+    font-size: clamp(2rem, 12vw, 7rem);
+    color: #ff9300;
+    margin: 0;
+}
+
+.burger {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.shadow {
+    mix-blend-mode: multiply;
+}
+
+.text-container {
+    min-width: 50vw;
+    height: 100vh;
+    position: absolute;
+}
+
+.text-container .text-body {
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    width: 30vw;
+    transform: translateX(-50%);
+    font-size: clamp(1.2rem, 2vw, 1.5rem);
+    font-weight: 500;
+    color: #360202;
+}
+
+.text-body span {
+    display: block;
+    margin-top: 1em;
+    font-weight: 700;
+}
+
+.replay-btn {
+
+    position: absolute;
+    bottom: 20%;
+    right: 5%;
+    padding: 1em 3em;
+    border-radius: 4em;
+    font-size: 1.4rem;
+    background: #fbcd3b;
+    border: none;
+    color: #8f0001;
+    cursor: pointer;
+    z-index: 65;
+}
+
+.text-title {
+    position: absolute;
+    width: 100vw;
+    top: 25%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+.top-title-outline, .top-title {
+    margin: -0.8em;
+    font-size: 5rem;
+}
+
+.bottom-title-outline, .bottom-title {
+    margin: -0.8em;
+    font-size: 6.5rem;
+}
+
+.bottom-title {
+    margin-top: -0.7em;
+}
+
+.top-title-outline, .bottom-title-outline {
+    font-family: "Chunko Bold", sans-serif;
+    color: transparent;
+    -webkit-text-stroke: 1px #ff9300;
+    -webkit-text-fill-color: transparent;
+    border: none;
+    opacity: 0.5;
+}
+
+.opacity10 {
+    opacity: 0.15;
+}
+.opacity30 {
+    opacity: 0.3;
+}
+.opacity50 {
+    opacity: 0.4;
+}
+
+.flame {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translateX(50%);
+    z-index: 50;
+}
+
+.burger {
+    pointer-events: visible;
+}
